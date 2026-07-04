@@ -1,5 +1,7 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './sections/Hero';
+import { About } from './sections/About';
+import { Skills } from './sections/Skills';
 
 function App() {
   return (
@@ -10,12 +12,7 @@ function App() {
         <Hero />
 
         
-        <section id="about" className="min-h-screen flex items-center justify-center py-20 bg-slate-100/50 dark:bg-slate-900/20">
-          <div className="text-center">
-            <h1 className="text-5xl font-extrabold tracking-tight">About Section</h1>
-            <p className="mt-4 text-lg text-slate-500 dark:text-slate-400">Coming soon</p>
-          </div>
-        </section>
+        <About />
         
         <section id="experience" className="min-h-screen flex items-center justify-center py-20">
           <div className="text-center">
@@ -31,12 +28,7 @@ function App() {
           </div>
         </section>
         
-        <section id="skills" className="min-h-screen flex items-center justify-center py-20">
-          <div className="text-center">
-            <h1 className="text-5xl font-extrabold tracking-tight">Skills Section</h1>
-            <p className="mt-4 text-lg text-slate-500 dark:text-slate-400">Coming soon</p>
-          </div>
-        </section>
+        <Skills />
         
         <section id="testimonials" className="min-h-screen flex items-center justify-center py-20 bg-slate-100/50 dark:bg-slate-900/20">
           <div className="text-center">
