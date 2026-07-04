@@ -4,6 +4,9 @@ import { About } from './sections/About';
 import { Skills } from './sections/Skills';
 import { Experience } from './sections/Experience';
 import { Projects } from './sections/Projects';
+import { Testimonials } from './sections/Testimonials';
+import { Contact } from './sections/Contact';
+import { Footer } from './sections/Footer';
 
 function App() {
   return (
@@ -22,26 +25,11 @@ function App() {
         
         <Skills />
         
-        <section id="testimonials" className="min-h-screen flex items-center justify-center py-20 bg-slate-100/50 dark:bg-slate-900/20">
-          <div className="text-center">
-            <h1 className="text-5xl font-extrabold tracking-tight">Testimonials Section</h1>
-            <p className="mt-4 text-lg text-slate-500 dark:text-slate-400">Coming soon</p>
-          </div>
-        </section>
-        
-        <section id="contact" className="min-h-screen flex items-center justify-center py-20">
-          <div className="text-center">
-            <h1 className="text-5xl font-extrabold tracking-tight">Contact Section</h1>
-            <p className="mt-4 text-lg text-slate-500 dark:text-slate-400">Coming soon</p>
-          </div>
-        </section>
+        <Testimonials />
+        <Contact />
       </main>
 
-      <footer className="py-8 text-center border-t border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900/50">
-        <p className="text-sm text-slate-500 dark:text-slate-400">
-          &copy; {new Date().getFullYear()} Alex Rivera. All rights reserved.
-        </p>
-      </footer>
+      <Footer />
     </div>
   );
 }
