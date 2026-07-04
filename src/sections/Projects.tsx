@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, ExternalLink, ArrowUpRight, FolderGit2 } from 'lucide-react';
-import { portfolioData, Project } from '../data/portfolioData';
+import { ExternalLink, ArrowUpRight, FolderGit2 } from 'lucide-react';
+import { GithubIcon } from '../components/SocialIcons';
+import { portfolioData } from '../data/portfolioData';
+import type { Project } from '../data/portfolioData';
 import { ProjectModal } from '../components/ProjectModal';
 
 const categories = ['All', 'Fullstack', 'Frontend', 'Backend', 'DevOps'] as const;
@@ -158,7 +160,7 @@ export function Projects() {
                       className="text-xs font-semibold text-slate-600 hover:text-sky-500 dark:text-slate-400 dark:hover:text-sky-400 flex items-center gap-1 transition-colors focus:outline-hidden"
                       aria-label={`Open GitHub repository for ${project.title}`}
                     >
-                      <Github size={14} />
+                      <GithubIcon size={14} />
                       GitHub
                     </a>
                   </div>

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Twitter, Mail, ArrowUp, Code2 } from 'lucide-react';
+import { Mail, ArrowUp, Code2 } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, TwitterIcon } from '../components/SocialIcons';
 import { portfolioData } from '../data/portfolioData';
 
 export function Footer() {
@@ -33,9 +34,9 @@ export function Footer() {
         {/* Social Icons Row */}
         <div className="flex items-center gap-4">
           {[
-            { icon: <Github size={18} />, href: socials.github, label: 'GitHub' },
-            { icon: <Linkedin size={18} />, href: socials.linkedin, label: 'LinkedIn' },
-            { icon: <Twitter size={18} />, href: socials.twitter, label: 'Twitter/X' },
+            { icon: <GithubIcon size={18} />, href: socials.github, label: 'GitHub' },
+            { icon: <LinkedinIcon size={18} />, href: socials.linkedin, label: 'LinkedIn' },
+            { icon: <TwitterIcon size={18} />, href: socials.twitter, label: 'Twitter/X' },
             { icon: <Mail size={18} />, href: `mailto:${socials.email}`, label: 'Email' },
           ].map((item, idx) => (
             <a

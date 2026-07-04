@@ -1,7 +1,8 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, ExternalLink, Github, CheckCircle2 } from 'lucide-react';
-import { Project } from '../data/portfolioData';
+import { X, ExternalLink, CheckCircle2 } from 'lucide-react';
+import { GithubIcon } from './SocialIcons';
+import type { Project } from '../data/portfolioData';
 
 interface ProjectModalProps {
   project: Project | null;
@@ -137,7 +138,7 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
                   rel="noopener noreferrer"
                   className="px-6 py-3 rounded-full glass-card hover:bg-slate-200/50 dark:hover:bg-slate-800/40 text-slate-800 dark:text-slate-200 font-medium text-sm flex items-center justify-center gap-2 hover:scale-102 transition-all duration-300 focus:outline-hidden"
                 >
-                  <Github size={16} />
+                  <GithubIcon size={16} />
                   View GitHub Source
                 </a>
               </div>

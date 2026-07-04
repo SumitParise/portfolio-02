@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Twitter, Mail, ArrowRight, Download } from 'lucide-react';
+import { Mail, ArrowRight, Download } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, TwitterIcon } from '../components/SocialIcons';
 import { portfolioData } from '../data/portfolioData';
 import { ParticleBackground } from '../components/ParticleBackground';
 
@@ -38,7 +39,7 @@ export function Hero() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: 'spring', stiffness: 100, damping: 18 },
+      transition: { type: 'spring' as const, stiffness: 100, damping: 18 },
     },
   };
 
@@ -124,9 +125,9 @@ export function Hero() {
             className="flex items-center gap-5 mt-8"
           >
             {[
-              { icon: <Github size={20} />, href: socials.github, label: 'GitHub' },
-              { icon: <Linkedin size={20} />, href: socials.linkedin, label: 'LinkedIn' },
-              { icon: <Twitter size={20} />, href: socials.twitter, label: 'Twitter/X' },
+              { icon: <GithubIcon size={20} />, href: socials.github, label: 'GitHub' },
+              { icon: <LinkedinIcon size={20} />, href: socials.linkedin, label: 'LinkedIn' },
+              { icon: <TwitterIcon size={20} />, href: socials.twitter, label: 'Twitter/X' },
               { icon: <Mail size={20} />, href: `mailto:${socials.email}`, label: 'Email' },
             ].map((link, idx) => (
               <motion.a

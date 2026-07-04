@@ -33,7 +33,7 @@ export function About() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: 'spring', stiffness: 80, damping: 15 },
+      transition: { type: 'spring' as const, stiffness: 80, damping: 15 },
     },
   };
 
